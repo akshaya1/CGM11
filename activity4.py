@@ -1,0 +1,5 @@
+s = input("Enter binary string: ")
+ones = s.count('1')
+zeros = s.count('0')
+print("Ones:", ones)
+print("Zeros:", zeros)
